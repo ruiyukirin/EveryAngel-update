@@ -1,4 +1,4 @@
-versionCode=13
-versionName=1.12
+versionCode=14
+versionName=1.13
 url=https://raw.githubusercontent.com/ruiyukirin/EveryAngel-update/main/EveryAngel.apk
-note=Sina mail support; server quick-reference in the guide
+note=Chinese / English switch in Settings
