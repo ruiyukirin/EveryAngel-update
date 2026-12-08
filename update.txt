@@ -1,4 +1,4 @@
-versionCode=12
-versionName=1.11
+versionCode=13
+versionName=1.12
 url=https://raw.githubusercontent.com/ruiyukirin/EveryAngel-update/main/EveryAngel.apk
-note=Daily auto-start at 04:00 and 13:00
+note=Sina mail support; server quick-reference in the guide
