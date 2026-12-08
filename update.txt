@@ -1,4 +1,4 @@
-versionCode=15
-versionName=1.14
+versionCode=16
+versionName=1.15
 url=https://raw.githubusercontent.com/ruiyukirin/EveryAngel-update/main/EveryAngel.apk
-note=Home, Settings, More and Log are now separate pages
+note=Mail setup is now a 3-step wizard and sends a test email in one tap
