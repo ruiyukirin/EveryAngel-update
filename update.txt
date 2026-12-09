@@ -1,4 +1,4 @@
-versionCode=16
-versionName=1.15
+versionCode=17
+versionName=1.16
 url=https://raw.githubusercontent.com/ruiyukirin/EveryAngel-update/main/EveryAngel.apk
-note=Mail setup is now a 3-step wizard and sends a test email in one tap
+note=Command pickup is more robust: searches junk folders, ignores read status, and logs the exact reason
