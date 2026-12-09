@@ -1,4 +1,4 @@
-versionCode=17
-versionName=1.16
+versionCode=18
+versionName=1.17
 url=https://raw.githubusercontent.com/ruiyukirin/EveryAngel-update/main/EveryAngel.apk
-note=Command pickup is more robust: searches junk folders, ignores read status, and logs the exact reason
+note=Update checks now answer on screen; mail command search tries several server dialects
